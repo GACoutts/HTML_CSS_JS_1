@@ -1,0 +1,12 @@
+body {
+    background-color: aqua
+}
+
+p {
+    color: crimson;
+}
+
+.headPage{
+border: 2px outset brown;
+background-color: bisque;
+}
