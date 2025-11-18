@@ -10,3 +10,19 @@ p {
 border: 2px outset brown;
 background-color: bisque;
 }
+
+.navbar{
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    background-color: black;
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: chartreuse;
+    text-align: center;
+    padding: 14px;
+    text-decoration: underline;
+}
