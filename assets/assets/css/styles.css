@@ -6,16 +6,17 @@ p {
     color: crimson;
 }
 
-.headPage{
-border: 2px outset brown;
-background-color: bisque;
+.navbar .headPage{
+font-size: 20px;
 }
 
 .navbar{
     position: sticky;
     top: 0;
-    overflow: hidden;
     background-color: black;
+    border: 2px;
+    border-color: aqua;
+    overflow: hidden;
 }
 
 .navbar a {
@@ -25,4 +26,5 @@ background-color: bisque;
     text-align: center;
     padding: 14px;
     text-decoration: underline;
+    margin-left: 15px;
 }
