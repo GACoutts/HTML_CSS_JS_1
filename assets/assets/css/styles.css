@@ -6,17 +6,19 @@ p {
     color: crimson;
 }
 
-.navbar .headPage{
+#headPage{
 font-size: 20px;
+color: brown;
 }
 
 .navbar{
     position: sticky;
     top: 0;
     background-color: black;
-    border: 2px;
+    border: 10px;
     border-color: aqua;
     overflow: hidden;
+    align-self: center;
 }
 
 .navbar a {
